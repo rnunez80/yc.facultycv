@@ -572,7 +572,10 @@ class Pbactionportfoliob(Item):
             years_of_service = str(self.YearsOfService)
         else:
             years_of_service = str(self.Type())
-        return years_of_service
+        # Keep the title on a single line: the FTI title (self.Type()) can
+        # contain stray newlines from multi-line XML property values, which
+        # TextLine validation rejects ("Constraint not satisfied").
+        return ' '.join(years_of_service.split())
 
     @title.setter
     def title(self, value):

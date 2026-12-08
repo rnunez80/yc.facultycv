@@ -7,8 +7,7 @@
   <!-- Basic properties -->
   <property
     i18n:translate=""
-    name="title">pbactionleave
-  </property>
+    name="title">pbactionleave</property>
   <property
     i18n:translate=""
     name="description"></property>
